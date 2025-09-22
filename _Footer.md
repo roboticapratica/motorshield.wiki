@@ -1,1 +1,0 @@
-Professor José de Assis
