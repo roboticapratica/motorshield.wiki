@@ -1,1 +1,0 @@
-Institucional ou mini curriculo.
